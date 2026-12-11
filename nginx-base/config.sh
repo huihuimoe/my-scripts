@@ -1,5 +1,5 @@
 #!/bin/bash
-nginx_version=1.31.10
+nginx_version=1.31.11
 # https://openresty.org/en/nginx-ssl-patches.html
 openresty_version=1.31.9
 openresty_patches=(
@@ -8,7 +8,6 @@ openresty_patches=(
   cache_manager_exit
   daemon_destroy_pool
   delayed_posted_events
-  hash_overflow
   init_cycle_pool_release
   no_error_pages
   privileged_agent_process
@@ -42,7 +41,7 @@ openresty_patches=(
   resolver_hosts
 )
 # https://github.com/nginx/njs
-njs_version=1.0.2
+njs_version=1.0.3
 # not really compatible the latest version
 # https://github.com/quickjs-ng/quickjs/releases
 # quickjs_ng_version=0.18.0

@@ -2,4 +2,4 @@
 . ../nginx-base/config.sh
 
 # https://boringssl.googlesource.com/boringssl
-boringssl_version=0.20261105.0
+boringssl_version=0.20261208.0

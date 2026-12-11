@@ -23,9 +23,9 @@ make install
 cd ..
 
 # https://github.com/tukaani-project/xz
-wget https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz
-tar -xzf xz-5.8.4.tar.gz
-cd xz-5.8.4
+wget https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz
+tar -xzf xz-5.8.5.tar.gz
+cd xz-5.8.5
 ./configure --disable-shared --prefix=$PREFIX
 make -j
 make install
@@ -75,19 +75,19 @@ cd ..
 
 # libxslt
 # https://mirrors.dotsrc.org/gcrypt/libgpg-error
-# wget https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.61.tar.bz2
-wget https://mirrors.dotsrc.org/gcrypt/libgpg-error/libgpg-error-1.61.tar.bz2
-tar -xvf libgpg-error-1.61.tar.bz2
-cd libgpg-error-1.61
+wget https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2
+# wget https://mirrors.dotsrc.org/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2
+tar -xvf libgpg-error-1.62.tar.bz2
+cd libgpg-error-1.62
 ./configure --disable-shared --prefix=$PREFIX
 make -j
 make install
 cd ..
 
 # https://mirrors.dotsrc.org/gcrypt/libgcrypt
-wget https://gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.12.4.tar.bz2
-tar -xjvf libgcrypt-1.12.4.tar.bz2
-cd libgcrypt-1.12.4
+wget https://gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.12.5.tar.bz2
+tar -xjvf libgcrypt-1.12.5.tar.bz2
+cd libgcrypt-1.12.5
 ./configure --disable-shared --prefix=$PREFIX --disable-avx2-support
 make -j
 make install
